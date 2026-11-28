@@ -15,7 +15,7 @@
 
 I am a military veteran, law enforcement Detective Sergeant,
 certified digital forensics examiner, and GIAC-certified
-cybersecurity professional with more than 14 years of
+cybersecurity professional with more than 13 years of
 investigative experience.
 
 My professional background includes criminal investigations,
